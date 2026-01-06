@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大清帝國：時光導覽</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap');
+        body {
+            font-family: 'Noto Serif TC', serif;
+            background-color: #fcf8f1;
+        }
+        .qing-gold { background-color: #d4af37; }
+        .qing-red { background-color: #8b0000; }
+        .card-shadow { box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="qing-red text-white py-12 px-4 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">大清帝國：歷史與文化導覽</h1>
+        <p class="text-lg opacity-90 text-yellow-200">探索兩百餘年的盛世與變革</p>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-12">
+        <!-- Navigation Tabs -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <button onclick="showSection('emperors')" class="px-6 py-2 qing-gold text-white rounded-full hover:bg-yellow-700 transition">歷代皇帝</button>
+            <button onclick="showSection('culture')" class="px-6 py-2 qing-gold text-white rounded-full hover:bg-yellow-700 transition">文化藝術</button>
+            <button onclick="showSection('food')" class="px-6 py-2 qing-gold text-white rounded-full hover:bg-yellow-700 transition">飲食幣制</button>
+            <button onclick="showSection('quiz')" class="px-6 py-2 bg-red-700 text-white rounded-full hover:bg-red-800 transition">挑戰測驗</button>
+        </div>
+
+        <!-- Section: Emperors -->
+        <section id="emperors" class="content-section">
+            <h2 class="text-3xl font-bold border-b-4 border-yellow-600 pb-2 mb-8">歷代皇帝與重要轉折</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-lg card-shadow">
+                    <h3 class="font-bold text-xl text-red-800 mb-2">康熙 (清聖祖)</h3>
+                    <p>在位61年，中國歷史上在位最久的皇帝。平定三藩、收台灣、奠定大清疆域基礎。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg card-shadow">
+                    <h3 class="font-bold text-xl text-red-800 mb-2">雍正 (清世宗)</h3>
+                    <p>設立軍機處，加強皇權。推行火耗歸公與攤丁入地，整頓財政吏治。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg card-shadow">
+                    <h3 class="font-bold text-xl text-red-800 mb-2">乾隆 (清高宗)</h3>
+                    <p>清朝鼎盛時期，自封「十全老人」，編纂《四庫全書》，但晚年吏治漸趨腐敗。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg card-shadow">
+                    <h3 class="font-bold text-xl text-red-800 mb-2">光緒與宣統</h3>
+                    <p>近代清朝的縮影，面對西方列強入侵與戊戌變法的失敗，最終於1912年告終。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Culture -->
+        <section id="culture" class="content-section hidden">
+            <h2 class="text-3xl font-bold border-b-4 border-yellow-600 pb-2 mb-8">文化與藝術高峰</h2>
+            <div class="bg-white p-8 rounded-lg card-shadow mb-8">
+                <h3 class="text-2xl font-bold mb-4">學術與戲曲</h3>
+                <ul class="list-disc ml-6 space-y-4">
+                    <li><strong>京劇誕生：</strong> 乾隆年間「四大徽班進京」，融合各派特色，成為中國代表性劇種。</li>
+                    <li><strong>古典文學：</strong> 《紅樓夢》達到巔峰，描寫了家族興衰與當時的社會面貌。</li>
+                    <li><strong>建築美學：</strong> 圓明園與頤和園體現了皇家園林的極致奢華與滿漢蒙藏的文化融合。</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section: Food & Currency -->
+        <section id="food" class="content-section hidden">
+            <h2 class="text-3xl font-bold border-b-4 border-yellow-600 pb-2 mb-8">飲食與貨幣制度</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg card-shadow">
+                    <h4 class="text-xl font-bold mb-3 text-red-700">滿漢全席</h4>
+                    <p>匯集宮廷與民間精華，常達108道菜餚。原本是為了促進滿漢官員和睦，後來演變為清代頂級盛宴。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg card-shadow">
+                    <h4 class="text-xl font-bold mb-3 text-red-700">銀錢並行</h4>
+                    <p>實行「複本位制」。大額使用白銀（元寶），小額使用方孔銅錢（制錢）。晚期開始出現龍洋等機制幣。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Quiz -->
+        <section id="quiz" class="content-section hidden">
+            <h2 class="text-3xl font-bold border-b-4 border-red-700 pb-2 mb-8">知識力大挑戰</h2>
+            <div id="quiz-container" class="bg-white p-8 rounded-lg card-shadow">
+                <div id="quiz-content">
+                    <!-- Questions will be injected here -->
+                </div>
+                <button id="submit-btn" onclick="gradeQuiz()" class="mt-8 px-10 py-3 bg-red-700 text-white font-bold rounded hover:bg-red-800">送出答案</button>
+                <div id="result" class="mt-6 hidden p-4 rounded text-center text-xl font-bold"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-gray-400 py-8 text-center mt-12">
+        <p>© 2025 清朝歷史數位學習平台</p>
+    </footer>
+
+    <script>
+        const quizData = [
+            { q: "清朝是哪一個民族建立的王朝？", a: ["滿族", "漢族", "蒙古族", "回族"], c: 0 },
+            { q: "哪位皇帝在位61年，開創了康乾盛世？", a: ["雍正", "康熙", "乾隆", "道光"], c: 1 },
+            { q: "清朝為了加強皇權、處理緊急軍務而設立的機構是？", a: ["內閣", "中書省", "軍機處", "總理衙門"], c: 2 },
+            { q: "清朝時規模最大的叢書是？", a: ["永樂大典", "四庫全書", "天工開物", "本草綱目"], c: 1 },
+            { q: "「四大徽班進京」直接促進了哪種劇種的形成？", a: ["粵劇", "崑曲", "京劇", "豫劇"], c: 2 },
+            { q: "滿漢全席通常約有多少道菜餚？", a: ["36道", "72道", "108道以上", "500道"], c: 2 },
+            { q: "清朝大額交易主要使用的貨幣單位是？", a: ["銅板", "交子", "白銀（兩）", "龍銀"], c: 2 },
+            { q: "清朝最後一位皇帝是誰？", a: ["光緒", "同治", "溥儀", "咸豐"], c: 2 },
+            { q: "哪部小說被公認為中國古典小說的巔峰之作？", a: ["三國演義", "西遊記", "紅樓夢", "水滸傳"], c: 2 },
+            { q: "晚清時期開始出現的圓形機器鑄造銀幣俗稱？", a: ["馬蹄銀", "金條", "龍洋", "通寶"], c: 2 }
+        ];
+
+        function showSection(sectionId) {
+            document.querySelectorAll('.content-section').forEach(s => s.classList.add('hidden'));
+            document.getElementById(sectionId).classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        function initQuiz() {
+            const container = document.getElementById('quiz-content');
+            container.innerHTML = quizData.map((data, idx) => `
+                <div class="mb-8 p-4 border-b border-gray-100">
+                    <p class="font-bold text-lg mb-4">${idx + 1}. ${data.q}</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        ${data.a.map((opt, i) => `
+                            <label class="flex items-center p-3 border rounded cursor-pointer hover:bg-yellow-50">
+                                <input type="radio" name="q${idx}" value="${i}" class="mr-3">
+                                ${opt}
+                            </label>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function gradeQuiz() {
+            let score = 0;
+            quizData.forEach((data, idx) => {
+                const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+                if (selected && parseInt(selected.value) === data.c) {
+                    score++;
+                }
+            });
+
+            const resultDiv = document.getElementById('result');
+            resultDiv.classList.remove('hidden');
+            resultDiv.classList.add('bg-yellow-100');
+            resultDiv.innerHTML = `您的得分為：${score} / ${quizData.length}<br>${score >= 8 ? '太棒了！您對清朝歷史非常了解！' : '繼續努力，再看一遍資料吧！'}`;
+            
+            document.getElementById('submit-btn').innerText = "重新測驗";
+            document.getElementById('submit-btn').onclick = () => location.reload();
+        }
+
+        window.onload = initQuiz;
+    </script>
+</body>
+</html>
